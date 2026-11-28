@@ -12,7 +12,7 @@ export function ShopProvider({ children }) {
   const [merchant, setMerchant] = useState(null);
   const [homeConfig, setHomeConfig] = useState(null);
   const [categories, setCategories] = useState([]);
-  const [hotProducts, setHotProducts] = useState([]);
+  const [recommendProducts, setRecommendProducts] = useState([]);
   const [promotion, setPromotion] = useState(null);
   const [payChannels, setPayChannels] = useState({ zhongbing: true, wxpay: true });
   const [freightRule, setFreightRule] = useState({ base: 0, freeOver: 0 });
@@ -63,7 +63,7 @@ export function ShopProvider({ children }) {
         setMerchant(home.merchant);
         setHomeConfig(home.homeConfig);
         setCategories(home.categories);
-        setHotProducts(home.hotProducts || []);
+        setRecommendProducts(home.recommendProducts || []);
         setPromotion(home.promotion || null);
         setPayChannels(home.payChannels || { zhongbing: true, wxpay: true });
         setFreightRule(home.freightRule || { base: 0, freeOver: 0 });
@@ -156,7 +156,7 @@ export function ShopProvider({ children }) {
         merchant,
         homeConfig,
         categories,
-        hotProducts,
+        recommendProducts,
         promotion,
         payChannels,
         freightRule,

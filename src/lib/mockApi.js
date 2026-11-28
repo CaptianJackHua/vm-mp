@@ -4,7 +4,7 @@ import { seedData } from '../../server/seed.js';
 import { money, dateKey, nowISO, uid } from '../../shared/utils.js';
 
 const STORE_KEY = 'vm-mp-mock-db';
-const SEED_VERSION = 1;
+const SEED_VERSION = 2;
 
 let state = null;
 
@@ -351,7 +351,7 @@ const ROUTES = [
       const merchant = findMerchant(d, ctx.query.appId);
       if (!merchant) throw httpError(404, '未识别到所属供应商');
       const home = d.homeConfig[merchant.id];
-      const hotProducts = d.products
+      const recommendProducts = d.products
         .filter(
           (p) =>
             p.merchantId === merchant.id && p.status === 'approved' && p.channelStatus === 'on'
@@ -363,7 +363,8 @@ const ROUTES = [
         merchant: clone(merchant),
         homeConfig: clone(home),
         categories: clone(d.categories),
-        hotProducts: clone(hotProducts),
+        recommendProducts: clone(recommendProducts),
+        announcements: clone(home?.announcements || []),
         promotion: clone(d.config.promotions[merchant.id] || null),
         freightRule: clone(merchant.freight),
         payChannels: {
@@ -932,15 +933,14 @@ const ROUTES = [
       d.merchants.push(merchant);
       d.homeConfig[id] = {
         themeColor: '#1677ff',
-        slogan: '品质好物 · 优选直供',
-        notice: '欢迎光临，全场满 99 元包邮',
+        slogan: '健康好物 · 优选直供',
         banners: [],
-        quickNav: [],
-        sections: [],
+        announcements: [],
         intro: {
           title: shortName || name,
-          desc: '专注品质好物供应，为您提供优质服务。',
+          desc: '专注健康好物供应，为您提供优质服务。',
           tags: ['品质保障'],
+          stats: [],
           image: ''
         }
       };

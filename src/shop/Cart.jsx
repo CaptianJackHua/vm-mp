@@ -138,7 +138,7 @@ export default function Cart() {
       <div style={{ paddingTop: 30 }}>
         <Empty
           description={
-            <span style={{ color: '#8a919f', fontSize: 13 }}>购物车还是空的，去挑选好物吧</span>
+            <span style={{ color: '#8a919f', fontSize: 13 }}>购物车还是空的，去挑选健康好物吧</span>
           }
           style={{ padding: '48px 0' }}
         />

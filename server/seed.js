@@ -5,87 +5,87 @@ const banners = {
     {
       id: 'b_m1_1',
       image: img(
-        'fresh organic vegetables and fruits on a wooden table, bright natural light, premium grocery e-commerce banner, Chinese style, clean composition',
+        'traditional Chinese medicine dried herbs and roots arranged on wooden table, astragalus slices in ceramic dish, warm natural light, premium TCM e-commerce banner, clean composition',
         'landscape_16_9'
       ),
-      title: '中兵优选 · 产地直供',
-      subtitle: '当季好物 次日达',
+      title: '道地药材 · 中兵中医药',
+      subtitle: 'GAP 基地直供 全程溯源',
       link: 'category:c1'
     },
     {
       id: 'b_m1_2',
       image: img(
-        'premium northeast rice in burlap sack with rice grains, warm sunlight, food photography banner, high-end grocery, minimal',
+        'premium dried astragalus root slices in ceramic bowl, traditional Chinese herbal medicine, warm sunlight, minimal high-end product banner',
         'landscape_16_9'
       ),
-      title: '五常新米上市',
-      subtitle: '满 100 减 10',
-      link: 'product:p3'
+      title: '黄芪片新批次到仓',
+      subtitle: '补气固表 每日一杯',
+      link: 'product:p1'
     },
     {
       id: 'b_m1_3',
       image: img(
-        'cold pressed rapeseed oil bottle with fresh rapeseed flowers, clean studio lighting, grocery product banner',
+        'donkey hide gelatin cake in elegant gift box, Chinese herbal tonic, premium packaging, warm soft light, product banner',
         'landscape_16_9'
       ),
-      title: '压榨菜籽油特惠',
-      subtitle: '家庭厨房必备',
-      link: 'product:p4'
+      title: '阿胶固元膏礼盒',
+      subtitle: '冬季进补 满 300 减 50',
+      link: 'product:p3'
     }
   ],
   m2: [
     {
       id: 'b_m2_1',
       image: img(
-        'fresh peaches and mangoes in a gift box, colorful summer fruit, bright studio light, fruit shop banner, appetizing',
+        'reishi mushroom spore powder and health supplement capsules on clean white background, natural green accents, pharmacy style premium banner',
         'landscape_16_9'
       ),
-      title: '鲜果时光 · 当季鲜果',
-      subtitle: '冷链直发 坏果包赔',
-      link: 'category:c1'
+      title: '本草堂 · 营养保健',
+      subtitle: '蓝帽认证 批次可查',
+      link: 'category:c3'
     },
     {
       id: 'b_m2_2',
       image: img(
-        'daily nuts gift box with assorted nuts in bowls, warm wooden background, premium snack banner',
+        'assorted health supplement gift box with capsules and amber bottles, clean studio light, premium pharmacy banner',
         'landscape_16_9'
       ),
-      title: '每日坚果礼盒',
-      subtitle: '办公室零食首选',
-      link: 'product:p10'
+      title: '免疫营养礼盒',
+      subtitle: '送长辈的健康心意',
+      link: 'product:p7'
     }
   ],
   m3: [
     {
       id: 'b_m3_1',
       image: img(
-        'modern tech accessories flat lay, gan charger, usb c cable, power bank on dark blue background, sleek e-commerce banner',
+        'home wellness devices flat lay, neck massager, blood pressure monitor and moxibustion box on light gray background, clean medical style banner',
         'landscape_16_9'
       ),
-      title: '恒达数码 · 配件焕新',
-      subtitle: '原厂品质 一年质保',
+      title: '颐养康健 · 家用理疗',
+      subtitle: '二类器械备案 厂家直供',
       link: 'category:c4'
     },
     {
       id: 'b_m3_2',
       image: img(
-        '65w gallium nitride charger close up on minimal desk, blue neon accent, tech product banner',
+        'smart neck massager on minimal desk, warm soft light, health tech product banner, clean composition',
         'landscape_16_9'
       ),
-      title: '65W 氮化镓快充',
-      subtitle: '一个充电器搞定全部',
+      title: '智能颈椎按摩仪',
+      subtitle: '久坐族的肩颈放松',
       link: 'product:p12'
     }
   ]
 };
 
 const categories = [
-  { id: 'c1', name: '生鲜果蔬', icon: '🥬', sort: 1 },
-  { id: 'c2', name: '粮油调味', icon: '🌾', sort: 2 },
-  { id: 'c3', name: '休闲零食', icon: '🥜', sort: 3 },
-  { id: 'c4', name: '数码配件', icon: '🔌', sort: 4 },
-  { id: 'c5', name: '办公用品', icon: '🖊️', sort: 5 },
-  { id: 'c6', name: '家居日用', icon: '🏠', sort: 6 }
+  { id: 'c1', name: '中药饮片', icon: '🌿', sort: 1 },
+  { id: 'c2', name: '参茸滋补', icon: '🌱', sort: 2 },
+  { id: 'c3', name: '营养保健', icon: '🍯', sort: 3 },
+  { id: 'c4', name: '康养器械', icon: '🩺', sort: 4 },
+  { id: 'c5', name: '艾灸理疗', icon: '🔥', sort: 5 },
+  { id: 'c6', name: '药食同源', icon: '🥣', sort: 6 }
 ];
 
 function product(p) {
@@ -107,127 +107,132 @@ function product(p) {
 
 const products = [
   product({
-    id: 'p1',    name: '有机高山娃娃菜 500g',
-    subtitle: '高山基地直采 · 脆嫩清甜',
+    id: 'p1',
+    name: '有机黄芪片 250g',
+    subtitle: '甘肃陇西道地 · 切片均匀',
     categoryId: 'c1',
     merchantId: 'm1',
     source: 'zhongbing',
-    price: 6.8,
-    originPrice: 9.9,
+    price: 39.8,
+    originPrice: 59.0,
     stock: 120,
     sales: 2380,
-    unit: '份',
+    unit: '罐',
     images: [
-      img('fresh organic baby napa cabbage on wooden board, bright natural light, food photography, clean background'),
-      img('basket of fresh baby cabbage in farm field, morning sunlight, organic vegetable photography')
+      img('dried astragalus root slices in a glass jar, traditional Chinese herbal medicine, warm natural light, clean product photography'),
+      img('bundle of dried astragalus roots on wooden table, Chinese herbal medicine, rustic natural light')
     ],
     specs: [
-      { label: '500g/份', delta: 0 },
-      { label: '1000g/份', delta: 5.2 }
+      { label: '250g/罐', delta: 0 },
+      { label: '500g/罐', delta: 32 }
     ],
-    description: '来自海拔 1200 米高山基地，昼夜温差大，叶片脆嫩清甜。当日采摘、当日发运，全程冷链。',
+    description: '甘肃陇西道地产区黄芪，切片均匀、色泽自然。每日取 5-8 片煮水或煲汤，补气固表，全程无硫熏。',
     mirrorVersion: 'ZB-2026.11.01',
     createdAt: daysAgo(30)
   }),
   product({
     id: 'p2',
-    name: '云南高山蓝莓 125g*4 盒',
-    subtitle: '果径 18mm+ · 花青素满满',
+    name: '宁夏中宁枸杞 250g',
+    subtitle: '头茬大果 · 多糖含量高',
     categoryId: 'c1',
     merchantId: 'm1',
     source: 'zhongbing',
-    price: 49.9,
-    originPrice: 69.9,
+    price: 45.9,
+    originPrice: 59.9,
     stock: 0,
     sales: 860,
-    unit: '箱',
+    unit: '袋',
     images: [
-      img('fresh blueberries in wooden bowl, water droplets, dark blue berries macro photography, bright studio light'),
-      img('blueberry farm with ripe berries in morning light, shallow depth of field')
+      img('dried red goji berries in ceramic bowl, Chinese wolfberry, bright natural light, premium herbal product photography'),
+      img('goji berry orchard with ripe red berries in Ningxia China, morning sunlight')
     ],
-    description: '云南高原产区，果径 18mm 以上，颗颗手选。整箱冷链配送，建议 3 日内食用。',
+    specs: [
+      { label: '250g/袋', delta: 0 },
+      { label: '500g/袋', delta: 35 }
+    ],
+    description: '宁夏中宁头茬枸杞，颗粒饱满、甜味自然，无添加染色。泡水、煮粥、煲汤皆宜。',
     mirrorVersion: 'ZB-2026.11.01',
     createdAt: daysAgo(28)
   }),
   product({
     id: 'p3',
-    name: '五常大米 5kg',
-    subtitle: '稻花香 2 号 · 当季新米',
+    name: '阿胶固元膏 300g',
+    subtitle: '古法熬制 · 即食滋补',
     categoryId: 'c2',
     merchantId: 'm1',
     source: 'zhongbing',
-    price: 69.9,
-    originPrice: 89.0,
+    price: 129.0,
+    originPrice: 169.0,
     stock: 300,
     sales: 1580,
-    unit: '袋',
+    unit: '盒',
     images: [
-      img('premium rice grains close up in burlap sack, warm light, food product photography, high quality'),
-      img('bowl of steamed white rice on wooden table, steam, appetizing food photography')
+      img('donkey hide gelatin cake with walnuts and sesame in gift box, Chinese herbal tonic, warm light, premium product photography'),
+      img('sliced ejiao cake pieces on ceramic plate, dark brown, Chinese health food, close up')
     ],
     specs: [
-      { label: '5kg/袋', delta: 0 },
-      { label: '10kg/袋', delta: 62 }
+      { label: '300g/盒', delta: 0 },
+      { label: '600g/盒', delta: 118 }
     ],
-    description: '五常核心产区稻花香 2 号，当季新米，米香浓郁，粒粒饱满。真空锁鲜包装。',
+    description: '东阿工艺慢火熬制，配以核桃仁、黑芝麻、黄酒，切块即食。每日 1-2 块，温水送服。',
     mirrorVersion: 'ZB-2026.10.18',
     createdAt: daysAgo(26)
   }),
   product({
     id: 'p4',
-    name: '有机压榨菜籽油 5L',
-    subtitle: '物理压榨 · 非转基因',
-    categoryId: 'c2',
+    name: '岷县当归片 200g',
+    subtitle: '甘肃岷县 · 香气浓郁',
+    categoryId: 'c1',
     merchantId: 'm1',
     source: 'local',
-    price: 89.0,
-    originPrice: 109.0,
+    price: 45.0,
+    originPrice: 55.0,
     stock: 88,
     sales: 420,
-    unit: '桶',
+    unit: '袋',
     images: [
-      img('golden rapeseed oil in glass bottle with rapeseed flowers, clean studio lighting, premium food product'),
-      img('rapeseed field under blue sky, yellow flowers, countryside landscape photography')
+      img('dried angelica sinensis slices in glass jar, Chinese herbal medicine, warm studio lighting, clean background'),
+      img('dried angelica roots on bamboo mat, traditional Chinese medicine, natural light')
     ],
-    description: '选用非转基因油菜籽，物理压榨工艺，保留天然营养与香味。适合中式烹饪。',
+    description: '甘肃岷县当归切片，油润香气足，适合煲汤、炖鸡、煮水，是家庭常备的养血药材。',
     version: 3,
     createdAt: daysAgo(18)
   }),
   product({
     id: 'p5',
-    name: '赣南脐橙 5 斤装',
-    subtitle: '现摘现发 · 甜度 15°',
-    categoryId: 'c1',
+    name: '霍山石斛枫斗 100g',
+    subtitle: '仿野生种植 · 胶质饱满',
+    categoryId: 'c2',
     merchantId: 'm1',
     source: 'local',
-    price: 29.9,
-    originPrice: 39.9,
+    price: 199.0,
+    originPrice: 259.0,
     stock: 200,
     sales: 0,
-    unit: '箱',
+    unit: '盒',
     status: 'pending',
     version: 1,
     mirrorRefId: 'p17',
     images: [
-      img('fresh navel oranges in wooden crate, green leaves, bright orange color, fruit photography'),
-      img('navel orange orchard in Jiangxi China, ripe oranges on trees, sunny day')
+      img('dried dendrobium officinale fengdou in elegant box, Chinese precious herbal medicine, clean studio light'),
+      img('dendrobium plants growing on rock in Huoshan China, misty mountain, natural habitat')
     ],
     specs: [
-      { label: '5 斤装', delta: 0 },
-      { label: '10 斤装', delta: 25 }
+      { label: '100g/盒', delta: 0 },
+      { label: '200g/盒', delta: 180 }
     ],
-    description: '江西赣南核心产区脐橙，现摘现发，皮薄多汁，甜度可达 15 度。',
+    description: '霍山仿野生种植石斛，卷制枫斗，胶质饱满。可煮水、炖汤或直接嚼服。',
     createdAt: daysAgo(2)
   }),
   product({
     id: 'p6',
-    name: '临安山核桃仁 250g',
-    subtitle: '手剥椒盐味 · 每日坚果',
-    categoryId: 'c3',
+    name: '西洋参切片 100g',
+    subtitle: '进口参源 · 薄片易泡',
+    categoryId: 'c2',
     merchantId: 'm1',
     source: 'local',
-    price: 59.9,
-    originPrice: 79.9,
+    price: 159.0,
+    originPrice: 199.0,
     stock: 40,
     sales: 0,
     unit: '罐',
@@ -235,274 +240,278 @@ const products = [
     version: 1,
     mirrorRefId: 'p19',
     images: [
-      img('roasted pecan kernels in glass jar, close up, warm light, snack product photography'),
-      img('pecan nuts on rustic wooden board with shells, natural light')
+      img('american ginseng slices in glass jar, pale yellow herbal medicine, clean studio photography'),
+      img('ginseng roots on rustic wooden board, natural light, Chinese herbal medicine')
     ],
-    description: '临安原产山核桃，手工剥仁，椒盐味，独立罐装锁鲜。',
+    description: '进口参源西洋参，切薄片易冲泡，适合日常泡水，口感微苦回甘。',
     createdAt: daysAgo(5)
   }),
   product({
     id: 'p7',
-    name: '阳山水蜜桃 4 个装',
-    subtitle: '软糯多汁 · 顺丰冷链',
-    categoryId: 'c1',
+    name: '破壁灵芝孢子粉 60 袋',
+    subtitle: '赤芝孢子 · 破壁率 99%',
+    categoryId: 'c3',
     merchantId: 'm2',
     source: 'zhongbing',
-    price: 39.9,
-    originPrice: 49.9,
+    price: 398.0,
+    originPrice: 468.0,
     stock: 60,
     sales: 1290,
     unit: '盒',
     images: [
-      img('ripe honey peaches in gift box, pink and white, soft light, fruit product photography, premium'),
-      img('honey peach orchard, peaches on branches, summer sunlight')
+      img('reishi mushroom spore powder sachets and capsules in gift box, health supplement, clean white background, premium'),
+      img('red reishi mushroom growing on wood, glossy surface, close up natural light')
     ],
-    description: '无锡阳山产区水蜜桃，果肉软糯，汁水充盈。顺丰冷链直发，坏果包赔。',
+    specs: [
+      { label: '60 袋/盒', delta: 0 },
+      { label: '120 袋/盒', delta: 360 }
+    ],
+    description: '赤芝孢子经低温物理破壁，破壁率 99%，独立小袋分装。每日 1-2 袋温水冲服。',
     mirrorVersion: 'ZB-2026.11.01',
     createdAt: daysAgo(24)
   }),
   product({
     id: 'p8',
-    name: '海南贵妃芒 5 斤',
-    subtitle: '树上熟 · 香甜细腻',
-    categoryId: 'c1',
+    name: '维生素 C 咀嚼片 100 片',
+    subtitle: '甜橙味 · 每日一片',
+    categoryId: 'c3',
     merchantId: 'm2',
     source: 'local',
-    price: 45.9,
-    originPrice: 59.9,
+    price: 69.9,
+    originPrice: 89.0,
     stock: 150,
     sales: 980,
-    unit: '箱',
+    unit: '瓶',
     status: 'approved',
     version: 2,
     images: [
-      img('ripe mangoes in woven basket, tropical fruits, bright sunlight, product photography'),
-      img('mango tree with ripe fruits in Hainan, blue sky, tropical farm')
+      img('vitamin c chewable tablets bottle with orange, clean white background, health supplement product photography'),
+      img('orange slices and vitamin tablets on light wooden table, fresh healthy lifestyle')
     ],
-    description: '海南三亚树上熟贵妃芒，果香浓郁，纤维少。自然成熟采摘，冷链发货。',
+    description: '甜橙味咀嚼片，每片含维生素 C 100mg，蓝帽认证，适合日常补充。',
     createdAt: daysAgo(16)
   }),
   product({
     id: 'p9',
-    name: '新奇士柠檬 6 个',
-    subtitle: '皮薄汁多 · 冷饮搭档',
-    categoryId: 'c1',
+    name: '复合益生菌冻干粉 30 袋',
+    subtitle: '10 种菌株 · 常温保存',
+    categoryId: 'c3',
     merchantId: 'm2',
     source: 'zhongbing',
-    price: 19.9,
-    originPrice: 25.9,
+    price: 129.0,
+    originPrice: 159.0,
     stock: 0,
     sales: 760,
-    unit: '袋',
+    unit: '盒',
     images: [
-      img('fresh lemons in mesh bag, yellow citrus, water drops, bright studio photography'),
-      img('lemon slices with mint in water glass, refreshing summer drink')
+      img('probiotic powder sachets in white box, health supplement, clean minimal product photography'),
+      img('probiotic powder mixed in glass of water, morning light, healthy lifestyle photography')
     ],
-    description: '进口新奇士柠檬，果形饱满，皮薄多汁，冷饮、烘焙皆宜。',
+    description: '10 种活性菌株复配，每袋活菌数 200 亿 CFU，独立铝箔袋常温保存，饭后冲服。',
     mirrorVersion: 'ZB-2026.09.20',
     createdAt: daysAgo(22)
   }),
   product({
     id: 'p10',
-    name: '每日坚果礼盒 750g',
-    subtitle: '30 小包 · 六种坚果',
-    categoryId: 'c3',
+    name: '即食阿胶糕礼盒 500g',
+    subtitle: '红枣核桃 · 独立小包',
+    categoryId: 'c2',
     merchantId: 'm2',
     source: 'zhongbing',
-    price: 79.9,
-    originPrice: 99.0,
+    price: 99.0,
+    originPrice: 129.0,
     stock: 90,
     sales: 2140,
     unit: '盒',
     images: [
-      img('assorted nuts and dried fruits in gift box, almonds cashews cranberries, premium snack photography'),
-      img('daily nut packs arranged on table, mixed nuts, healthy snack')
+      img('ejiao cake with red dates and walnuts in premium gift box, Chinese health food, warm studio light'),
+      img('individually wrapped ejiao cake pieces arranged on table, dark brown, product photography')
     ],
-    description: '每日坚果礼盒，含巴旦木、腰果、核桃仁、蔓越莓等六种坚果果干，独立小包装。',
+    description: '阿胶配红枣、核桃、黑芝麻熬制，独立小包锁鲜，随身携带，每日一块。',
     mirrorVersion: 'ZB-2026.11.01',
     createdAt: daysAgo(20)
   }),
   product({
     id: 'p11',
-    name: '手工红薯粉条 500g',
-    subtitle: '农家手工 · 久煮不烂',
-    categoryId: 'c2',
+    name: '古法秋梨膏 300g',
+    subtitle: '慢火熬制 · 无添加蔗糖',
+    categoryId: 'c6',
     merchantId: 'm2',
     source: 'local',
-    price: 15.8,
-    originPrice: 19.9,
+    price: 59.8,
+    originPrice: 79.9,
     stock: 25,
     sales: 0,
-    unit: '袋',
+    unit: '瓶',
     status: 'pending',
     version: 1,
     images: [
-      img('dried sweet potato vermicelli bundles on bamboo mat, rustic farm style, natural light'),
-      img('sweet potato starch noodles in bowl with vegetables, Chinese home cooking')
+      img('pear syrup in glass jar with fresh pears, amber color, Chinese traditional health food, warm light'),
+      img('fresh pears on wooden table with honey, autumn harvest, natural light')
     ],
-    description: '农家手工制作红薯粉条，无添加，晶莹剔透，久煮不烂，炖菜火锅皆宜。',
+    description: '雪梨慢火熬制 12 小时，不加蔗糖与防腐剂，温水冲饮，秋冬润喉。',
     createdAt: daysAgo(1)
   }),
   product({
     id: 'p12',
-    name: '65W 氮化镓快充充电器',
-    subtitle: '双口输出 · 折叠插脚',
+    name: '智能颈椎按摩仪',
+    subtitle: '热敷 + 脉冲 · 6 档力度',
     categoryId: 'c4',
     merchantId: 'm3',
     source: 'zhongbing',
-    price: 129.0,
-    originPrice: 169.0,
+    price: 299.0,
+    originPrice: 399.0,
     stock: 500,
     sales: 3260,
-    unit: '个',
+    unit: '台',
     images: [
-      img('65w gan fast charger on minimal gray background, usb c ports, tech product photography, studio light'),
-      img('gan charger with laptop and phone on desk, modern workspace, blue accent light')
+      img('smart neck massager device on minimal light gray background, health tech product photography, studio light'),
+      img('person wearing neck massager while working at desk, comfortable, modern office, warm light')
     ],
     specs: [
-      { label: '白色', delta: 0 },
-      { label: '黑色', delta: 0 }
+      { label: '米白色', delta: 0 },
+      { label: '深空灰', delta: 0 }
     ],
-    description: '65W 大功率氮化镓充电器，双口智能分配，支持 PD/QC 快充协议，折叠插脚便携。',
+    description: '双脉冲 + 42℃ 热敷，6 档力度可调，久坐办公、低头族的肩颈放松之选。',
     mirrorVersion: 'ZB-2026.11.01',
     createdAt: daysAgo(32)
   }),
   product({
     id: 'p13',
-    name: '磁吸无线充电宝 10000mAh',
-    subtitle: '磁吸吸附 · 20W 快充',
+    name: '红外线理疗灯',
+    subtitle: '远红外热敷 · 家用烤灯',
     categoryId: 'c4',
     merchantId: 'm3',
     source: 'local',
-    price: 199.0,
-    originPrice: 249.0,
+    price: 259.0,
+    originPrice: 329.0,
     stock: 8,
     sales: 640,
-    unit: '个',
+    unit: '台',
     images: [
-      img('magnetic wireless power bank attached to smartphone, sleek design, dark background, tech product'),
-      img('power bank on desk with cable, minimal tech accessories flat lay')
+      img('infrared therapy lamp on adjustable stand, home physiotherapy device, clean white background, product photography'),
+      img('infrared heat lamp in cozy living room, warm red glow, home wellness scene')
     ],
-    description: '10000mAh 磁吸无线充电宝，支持 20W 有线快充，轻薄便携，出行必备。',
+    description: '远红外理疗灯，可调节角度与高度，家用热敷理疗，二类医疗器械备案。',
     version: 2,
     createdAt: daysAgo(12)
   }),
   product({
     id: 'p14',
-    name: 'Type-C 编织数据线 1.5m',
-    subtitle: '尼龙编织 · 100W 快充',
+    name: '上臂式电子血压计',
+    subtitle: '医用级精度 · 语音播报',
     categoryId: 'c4',
     merchantId: 'm3',
     source: 'zhongbing',
-    price: 29.9,
-    originPrice: 39.9,
+    price: 199.0,
+    originPrice: 269.0,
     stock: 999,
     sales: 5620,
-    unit: '根',
+    unit: '台',
     images: [
-      img('braided usb c cable coiled on dark surface, 100w fast charging, tech accessories photography'),
-      img('usb c cable connected to phone on wooden desk, close up, warm light')
+      img('upper arm blood pressure monitor on white table, medical device, clean product photography'),
+      img('elderly person measuring blood pressure at home, warm light, healthcare lifestyle')
     ],
-    description: '尼龙编织 Type-C 数据线，支持 100W PD 快充与 480Mbps 传输，耐弯折。',
+    description: '上臂式电子血压计，一键测量、语音播报、双人记忆，适合家庭日常监测。',
     mirrorVersion: 'ZB-2026.11.01',
     createdAt: daysAgo(35)
   }),
   product({
     id: 'p15',
-    name: '人体工学无线鼠标',
-    subtitle: '静音按键 · 三模连接',
+    name: '无烟艾灸盒套装',
+    subtitle: '控温滤烟 · 含 30 根艾柱',
     categoryId: 'c5',
     merchantId: 'm3',
     source: 'local',
-    price: 89.0,
-    originPrice: 119.0,
+    price: 128.0,
+    originPrice: 168.0,
     stock: 120,
     sales: 0,
-    unit: '个',
+    unit: '套',
     status: 'pending',
     version: 1,
     mirrorRefId: 'p18',
     images: [
-      img('ergonomic wireless mouse on white desk, minimal workspace, soft shadow, product photography'),
-      img('hand using ergonomic mouse at office desk, comfortable grip, modern office')
+      img('moxibustion box set with moxa sticks on wooden table, traditional Chinese therapy, warm natural light'),
+      img('person using moxibustion box on back at home, traditional Chinese medicine therapy, soft light')
     ],
-    description: '人体工学造型，静音微动，支持蓝牙/2.4G/有线三模连接，长续航。',
+    description: '控温滤烟艾灸盒，配 30 根三年陈艾柱，居家艾灸更省心。',
     createdAt: hoursAgo(52)
   }),
   product({
     id: 'p16',
-    name: '桌面多层收纳盒',
-    subtitle: '可叠加 · 大容量',
-    categoryId: 'c6',
+    name: '艾草足浴包 30 包',
+    subtitle: '三年陈艾 · 泡脚暖身',
+    categoryId: 'c5',
     merchantId: 'm3',
     source: 'zhongbing',
-    price: 45.0,
-    originPrice: 59.0,
+    price: 49.0,
+    originPrice: 69.0,
     stock: 0,
     sales: 380,
-    unit: '个',
+    unit: '袋',
     images: [
-      img('white desktop storage organizer with drawers, minimal stationery on desk, clean product photo'),
-      img('tidy study desk with storage boxes and stationery, cozy workspace')
+      img('herbal foot bath sachets with dried mugwort in linen bag, natural light, wellness product photography'),
+      img('feet soaking in wooden bucket with herbal water, cozy home wellness scene, warm light')
     ],
-    description: '桌面多层收纳盒，可自由叠加，分区收纳文具、化妆品与杂物。',
+    description: '三年陈艾配艾叶、生姜、红花，独立无纺布袋，煮泡皆可，睡前 20 分钟暖身。',
     mirrorVersion: 'ZB-2026.08.12',
     createdAt: daysAgo(40)
   }),
   product({
     id: 'p17',
-    name: '赣南脐橙 5 斤装（中兵镜像）',
-    subtitle: '中兵商城同款 · 产地直供',
+    name: '有机黄芪片（中兵镜像）',
+    subtitle: '中兵商城同款 · GAP 基地',
     categoryId: 'c1',
     merchantId: 'm1',
     source: 'zhongbing',
-    price: 32.9,
-    originPrice: 42.9,
+    price: 42.0,
+    originPrice: 62.0,
     stock: 500,
     sales: 1860,
-    unit: '箱',
+    unit: '罐',
     images: [
-      img('fresh navel oranges in crate with leaves, bright orange, fruit e-commerce photo')
+      img('dried astragalus slices in transparent jar, Chinese herbal medicine, clean e-commerce product photo')
     ],
-    description: '中兵商城同款赣南脐橙，产区直发，标准分级。',
+    description: '中兵商城同款有机黄芪片，GAP 基地直供，标准分级。',
     mirrorVersion: 'ZB-2026.11.01',
     createdAt: daysAgo(30)
   }),
   product({
     id: 'p18',
-    name: '人体工学无线鼠标（中兵镜像）',
-    subtitle: '中兵商城同款 · 静音三模',
-    categoryId: 'c5',
+    name: '智能颈椎按摩仪（中兵镜像）',
+    subtitle: '中兵商城同款 · 热敷脉冲',
+    categoryId: 'c4',
     merchantId: 'm3',
     source: 'zhongbing',
-    price: 99.0,
-    originPrice: 129.0,
+    price: 329.0,
+    originPrice: 429.0,
     stock: 300,
     sales: 720,
-    unit: '个',
+    unit: '台',
     images: [
-      img('wireless ergonomic mouse, premium product shot, dark gray, studio lighting')
+      img('smart neck massager, premium product shot, light gray, studio lighting')
     ],
-    description: '中兵商城同款人体工学无线鼠标，静音微动，三模连接。',
+    description: '中兵商城同款智能颈椎按摩仪，热敷脉冲双模式。',
     mirrorVersion: 'ZB-2026.11.01',
     createdAt: daysAgo(30)
   }),
   product({
     id: 'p19',
-    name: '临安山核桃仁 250g（中兵镜像）',
-    subtitle: '中兵商城同款 · 手剥椒盐',
-    categoryId: 'c3',
+    name: '九蒸九晒黑芝麻丸 300g',
+    subtitle: '中兵商城同款 · 低糖配方',
+    categoryId: 'c6',
     merchantId: 'm1',
     source: 'zhongbing',
-    price: 65.0,
-    originPrice: 85.0,
+    price: 79.0,
+    originPrice: 99.0,
     stock: 120,
     sales: 540,
-    unit: '罐',
+    unit: '盒',
     images: [
-      img('pecan kernels in transparent jar, premium nuts, studio product photography')
+      img('black sesame balls in gift box, Chinese health food, dark glossy surface, studio product photography')
     ],
-    description: '中兵商城同款临安山核桃仁，独立罐装。',
+    description: '中兵商城同款九蒸九晒黑芝麻丸，低糖配方，独立包装。',
     mirrorVersion: 'ZB-2026.11.01',
     createdAt: daysAgo(30)
   })
@@ -514,103 +523,138 @@ products.forEach((p) => {
 
 const homeConfig = {
   m1: {
-    themeColor: '#1677ff',
-    slogan: '产地直供 · 品质生活',
-    notice: '11.11 会员日：满 100 减 10，生鲜全场次日达，18:00 前下单当日发货',
+    themeColor: '#0f766e',
+    slogan: '道地药材 · 康养之选',
     banners: banners.m1,
-    quickNav: [
-      { id: 'q1', icon: '🥬', text: '生鲜果蔬', categoryId: 'c1' },
-      { id: 'q2', icon: '🌾', text: '粮油调味', categoryId: 'c2' },
-      { id: 'q3', icon: '🥜', text: '休闲零食', categoryId: 'c3' },
-      { id: 'q4', icon: '🔥', text: '热销榜单', categoryId: '' }
-    ],
-    sections: [
+    announcements: [
       {
-        id: 's_m1_1',
-        title: '产地直供',
-        desc: '深入源头基地，从田间到餐桌只需 24 小时',
-        image: img(
-          'farmer harvesting fresh vegetables in field, sunrise, warm and trustworthy atmosphere, photography',
-          'landscape_4_3'
-        ),
-        link: 'category:c1'
+        id: 'an_m1_1',
+        tag: '活动',
+        title: '冬季进补节 · 参茸 8 折',
+        desc: '11.20 - 12.10 参茸滋补品类满 300 减 50，阿胶固元膏同享',
+        date: daysAgo(1),
+        link: 'category:c2'
       },
       {
-        id: 's_m1_2',
-        title: '五常新米季',
-        desc: '核心产区稻花香，当季新米真空锁鲜',
-        image: img(
-          'rice field golden harvest, northeast China, blue sky, agricultural landscape photography',
-          'landscape_4_3'
-        ),
-        link: 'product:p3'
+        id: 'an_m1_2',
+        tag: '公告',
+        title: '黄芪片新批次已到仓',
+        desc: 'GAP 基地黄芪片检测报告同步上传，支持按批次查验',
+        date: daysAgo(3),
+        link: 'product:p1'
+      },
+      {
+        id: 'an_m1_3',
+        tag: '健康',
+        title: '冬季养生：辨体质再进补',
+        desc: '气虚、血虚进补方式不同，建议先咨询中医师再选滋补品',
+        date: daysAgo(6),
+        link: ''
       }
     ],
     intro: {
-      title: '中兵优选供应链',
-      desc: '专注生鲜与粮油供应链服务，服务 2000+ 企事业单位食堂，自建冷链仓配体系，全程可追溯。',
-      tags: ['产地直供', '全程冷链', '品质保障', '次日达'],
-      image: img('modern cold chain warehouse with fresh produce boxes, professional logistics, bright lighting')
+      title: '中兵优选中医药',
+      desc:
+        '深耕中医药供应链 12 年，与全国 20+ GAP 药材种植基地直连，中药饮片、参茸滋补品全程可溯源，为企业与家庭提供一站式健康方案。',
+      tags: ['GAP 药材基地', '道地药材', '全程溯源', '无硫熏制'],
+      stats: [
+        { label: '合作基地', value: '20+' },
+        { label: '在售 SKU', value: '600+' },
+        { label: '服务企业', value: '2000+' }
+      ],
+      image: img(
+        'traditional Chinese medicine pharmacy shelf with herbal drawers and glass jars, warm light, professional TCM supply chain'
+      )
     }
   },
   m2: {
-    themeColor: '#52c41a',
-    slogan: '当季鲜果 · 冷链直达',
-    notice: '鲜果时光会员专享：满 99 减 5，坏果包赔，48 小时内极速退款',
+    themeColor: '#3f8f5f',
+    slogan: '营养保健 · 科学补充',
     banners: banners.m2,
-    quickNav: [
-      { id: 'q1', icon: '🍑', text: '当季鲜果', categoryId: 'c1' },
-      { id: 'q2', icon: '🥜', text: '坚果零食', categoryId: 'c3' },
-      { id: 'q3', icon: '🌾', text: '粮油干货', categoryId: 'c2' },
-      { id: 'q4', icon: '🔥', text: '热销榜单', categoryId: '' }
-    ],
-    sections: [
+    announcements: [
       {
-        id: 's_m2_1',
-        title: '当季鲜果',
-        desc: '每日凌晨采摘，冷链直发，锁住新鲜',
-        image: img(
-          'fresh peaches and mangoes on ice in market, vibrant colors, fresh fruit photography',
-          'landscape_4_3'
-        ),
-        link: 'category:c1'
+        id: 'an_m2_1',
+        tag: '活动',
+        title: '免疫营养季 · 第二件半价',
+        desc: '破壁灵芝孢子粉、复合益生菌参与，满 500 再减 60',
+        date: daysAgo(2),
+        link: 'category:c3'
+      },
+      {
+        id: 'an_m2_2',
+        tag: '公告',
+        title: '蓝帽批号可在线查验',
+        desc: '每批次保健品均可在国家市监总局平台查询备案信息',
+        date: daysAgo(4),
+        link: ''
+      },
+      {
+        id: 'an_m2_3',
+        tag: '健康',
+        title: '益生菌怎么吃更有效',
+        desc: '饭后 30 分钟温水冲服，避免与抗生素同时服用',
+        date: daysAgo(9),
+        link: 'product:p9'
       }
     ],
     intro: {
-      title: '鲜果时光果蔬专营店',
-      desc: '深耕水果供应链 8 年，与全国 30+ 产区基地直连，全程冷链，坏果包赔。',
-      tags: ['基地直连', '冷链直发', '坏果包赔'],
-      image: img('fruit shop interior with colorful fresh fruits, bright and clean, retail photography')
+      title: '本草堂营养保健',
+      desc:
+        '专注营养保健食品 10 年，自有 GMP 洁净车间，蓝帽批号齐全，每批次第三方检测报告随货可查，只做可长期服用的日常营养。',
+      tags: ['GMP 车间', '蓝帽认证', '第三方检测', '批次可查'],
+      stats: [
+        { label: 'GMP 车间', value: '2 座' },
+        { label: '蓝帽批号', value: '38 个' },
+        { label: '复购用户', value: '12 万+' }
+      ],
+      image: img(
+        'clean pharmaceutical production line with supplement bottles, GMP workshop, bright professional photography'
+      )
     }
   },
   m3: {
-    themeColor: '#722ed1',
-    slogan: '数码配件 · 品质之选',
-    notice: '恒达数码：全场满 200 减 20，原厂品质一年质保，7 天无理由退换',
+    themeColor: '#b45309',
+    slogan: '家用理疗 · 颐养康健',
     banners: banners.m3,
-    quickNav: [
-      { id: 'q1', icon: '🔌', text: '充电配件', categoryId: 'c4' },
-      { id: 'q2', icon: '🖊️', text: '办公用品', categoryId: 'c5' },
-      { id: 'q3', icon: '🏠', text: '家居日用', categoryId: 'c6' },
-      { id: 'q4', icon: '🔥', text: '热销榜单', categoryId: '' }
-    ],
-    sections: [
+    announcements: [
       {
-        id: 's_m3_1',
-        title: '快充实验室',
-        desc: '氮化镓技术，小体积大功率，出行更轻便',
-        image: img(
-          'gan chargers and cables arranged on dark desk, blue neon lighting, tech product photography',
-          'landscape_4_3'
-        ),
+        id: 'an_m3_1',
+        tag: '活动',
+        title: '康养器械以旧换新',
+        desc: '旧按摩仪折价 80 元，限颈椎按摩仪与红外理疗灯',
+        date: daysAgo(1),
+        link: 'product:p12'
+      },
+      {
+        id: 'an_m3_2',
+        tag: '公告',
+        title: '二类医疗器械备案已公示',
+        desc: '全系康养器械均在店铺公示备案凭证，支持扫码核验',
+        date: daysAgo(5),
         link: 'category:c4'
+      },
+      {
+        id: 'an_m3_3',
+        tag: '健康',
+        title: '艾灸前后这些细节要注意',
+        desc: '饭后 1 小时施灸，灸后 2 小时内避免洗冷水澡',
+        date: daysAgo(8),
+        link: 'product:p15'
       }
     ],
     intro: {
-      title: '恒达数码配件',
-      desc: '专注 3C 数码配件研发与销售，自有工厂直供，全系产品通过 3C 认证，一年质保。',
-      tags: ['工厂直供', '3C 认证', '一年质保'],
-      image: img('modern electronics accessories store shelves, clean display, retail photography')
+      title: '颐养康健器械',
+      desc:
+        '专注家用康养器械研发与制造 8 年，自有工厂直供，二类医疗器械备案齐全，提供上门安装与一年质保，30 天无理由退换。',
+      tags: ['二类器械备案', '厂家直供', '一年质保', '上门安装'],
+      stats: [
+        { label: '备案产品', value: '26 款' },
+        { label: '服务家庭', value: '30 万+' },
+        { label: '售后网点', value: '120+' }
+      ],
+      image: img(
+        'modern home wellness device showroom with massage chairs and therapy lamps, clean bright retail photography'
+      )
     }
   }
 };
@@ -618,43 +662,43 @@ const homeConfig = {
 const merchants = [
   {
     id: 'm1',
-    name: '中兵优选供应链',
-    shortName: '中兵优选',
+    name: '中兵优选中医药供应链',
+    shortName: '中兵中医药',
     appId: 'wx0001supplier',
-    subject: '中兵优选供应链管理有限公司',
+    subject: '中兵优选中医药供应链管理有限公司',
     contact: '张伟',
     phone: '13800001111',
     status: 'active',
     settlement: { bank: '中国工商银行北京分行', account: '6222 **** **** 8888', cycle: 'T+1', rate: 0.6 },
-    theme: { primary: '#1677ff' },
+    theme: { primary: '#0f766e' },
     freight: { base: 8, freeOver: 99 },
     createdAt: daysAgo(320)
   },
   {
     id: 'm2',
-    name: '鲜果时光果蔬专营店',
-    shortName: '鲜果时光',
+    name: '本草堂营养保健专营店',
+    shortName: '本草堂',
     appId: 'wx0002fruit',
-    subject: '北京鲜果时光商贸有限公司',
+    subject: '北京本草堂健康科技有限公司',
     contact: '李娜',
     phone: '13800002222',
     status: 'active',
     settlement: { bank: '中国建设银行北京分行', account: '6217 **** **** 6666', cycle: 'T+3', rate: 0.6 },
-    theme: { primary: '#52c41a' },
+    theme: { primary: '#3f8f5f' },
     freight: { base: 6, freeOver: 59 },
     createdAt: daysAgo(240)
   },
   {
     id: 'm3',
-    name: '恒达数码配件旗舰店',
-    shortName: '恒达数码',
+    name: '颐养康健器械旗舰店',
+    shortName: '颐养康健',
     appId: 'wx0003digital',
-    subject: '深圳市恒达数码科技有限公司',
+    subject: '深圳市颐养康健医疗器械有限公司',
     contact: '王强',
     phone: '13800003333',
     status: 'active',
     settlement: { bank: '招商银行深圳分行', account: '6225 **** **** 3333', cycle: 'T+7', rate: 0.38 },
-    theme: { primary: '#722ed1' },
+    theme: { primary: '#b45309' },
     freight: { base: 10, freeOver: 129 },
     createdAt: daysAgo(180)
   }
@@ -779,7 +823,7 @@ const orders = [
     orderNo: orderNos.o1,
     merchantId: 'm1',
     userId: 'su_m1',
-    items: [orderItem('p1', '500g/份', 2), orderItem('p3', '5kg/袋', 1)],
+    items: [orderItem('p1', '250g/罐', 2), orderItem('p3', '300g/盒', 1)],
     payChannel: 'zhongbing',
     status: 'pending_pay',
     address: { name: '张伟', phone: '13800001111', region: '北京市 海淀区', detail: '中关村大街 27 号 中关村大厦 12 层' },
@@ -791,7 +835,7 @@ const orders = [
     orderNo: orderNos.o2,
     merchantId: 'm1',
     userId: 'su_m1',
-    items: [orderItem('p4', '标准装', 1), orderItem('p1', '1000g/份', 2)],
+    items: [orderItem('p4', '标准装', 1), orderItem('p1', '500g/罐', 2)],
     payChannel: 'zhongbing',
     status: 'pending_ship',
     address: { name: '张伟', phone: '13800001111', region: '北京市 海淀区', detail: '中关村大街 27 号 中关村大厦 12 层' },
@@ -804,7 +848,7 @@ const orders = [
     orderNo: orderNos.o3,
     merchantId: 'm1',
     userId: 'su_m1',
-    items: [orderItem('p3', '5kg/袋', 2)],
+    items: [orderItem('p3', '300g/盒', 2)],
     payChannel: 'wxpay',
     status: 'pending_receive',
     address: { name: '张伟', phone: '13800001111', region: '北京市 朝阳区', detail: '建国路 88 号 SOHO 现代城 B 座 1802' },
@@ -827,7 +871,7 @@ const orders = [
     orderNo: orderNos.o4,
     merchantId: 'm1',
     userId: 'su_m1',
-    items: [orderItem('p1', '500g/份', 5), orderItem('p3', '5kg/袋', 1)],
+    items: [orderItem('p1', '250g/罐', 5), orderItem('p3', '300g/盒', 1)],
     payChannel: 'wxpay',
     status: 'completed',
     address: { name: '张伟', phone: '13800001111', region: '北京市 海淀区', detail: '中关村大街 27 号 中关村大厦 12 层' },
@@ -851,7 +895,7 @@ const orders = [
     orderNo: orderNos.o5,
     merchantId: 'm2',
     userId: 'su_m2',
-    items: [orderItem('p7', '标准装', 1), orderItem('p10', '标准装', 1)],
+    items: [orderItem('p7', '60 袋/盒', 1), orderItem('p10', '标准装', 1)],
     payChannel: 'zhongbing',
     status: 'refunding',
     address: { name: '李娜', phone: '13800002222', region: '北京市 西城区', detail: '金融街 9 号 金融街购物中心 6 层' },
@@ -889,7 +933,7 @@ const orders = [
     orderNo: orderNos.o7,
     merchantId: 'm3',
     userId: 'su_m3',
-    items: [orderItem('p12', '白色', 1), orderItem('p14', '标准装', 2)],
+    items: [orderItem('p12', '米白色', 1), orderItem('p14', '标准装', 2)],
     payChannel: 'zhongbing',
     status: 'pending_receive',
     address: { name: '王强', phone: '13800003333', region: '深圳市 南山区', detail: '科技园中区 科苑路 15 号 科兴科学园 A 栋' },
@@ -940,7 +984,7 @@ const refunds = [
     merchantId: 'm1',
     userId: 'su_m1',
     amount: 10,
-    reason: '少件/漏发 · 娃娃菜少发 1 份',
+    reason: '少件/漏发 · 黄芪片少发 1 罐',
     type: '仅退款',
     status: 'done',
     createdAt: daysAgo(8.5),
@@ -959,7 +1003,7 @@ const refunds = [
     merchantId: 'm2',
     userId: 'su_m2',
     amount: 39.9,
-    reason: '商品破损 · 水蜜桃到货压坏 2 个',
+    reason: '商品破损 · 灵芝孢子粉外盒压瘪',
     type: '仅退款',
     status: 'pending',
     createdAt: hoursAgo(2),
@@ -974,12 +1018,12 @@ const refunds = [
     merchantId: 'm2',
     userId: 'su_m2',
     amount: 30,
-    reason: '口感不佳',
+    reason: '粉末轻微结块',
     type: '仅退款',
     status: 'rejected',
     createdAt: daysAgo(17),
     handledAt: daysAgo(16.5),
-    remark: '生鲜商品已签收 3 天，超出理赔时效',
+    remark: '保健食品已签收 3 天，超出理赔时效',
     timeline: [
       { time: daysAgo(17), text: '买家发起退款申请' },
       { time: daysAgo(16.5), text: '商家驳回：超出理赔时效' }
@@ -1101,10 +1145,10 @@ for (let day = 0; day < 7; day++) {
   const failCount = [2, 1, 0, 1, 0, 2, 0][day];
   const failures = [];
   if (failCount > 0) {
-    failures.push({ productId: 'p7', name: '阳山水蜜桃 4 个装', reason: '库存字段类型不匹配（字符串 → 数字）', time: hoursAgo(day * 24 + 3) });
+    failures.push({ productId: 'p7', name: '破壁灵芝孢子粉 60 袋', reason: '库存字段类型不匹配（字符串 → 数字）', time: hoursAgo(day * 24 + 3) });
   }
   if (failCount > 1) {
-    failures.push({ productId: 'p10', name: '每日坚果礼盒 750g', reason: '主图 URL 超时，图片下载失败', time: hoursAgo(day * 24 + 2) });
+    failures.push({ productId: 'p10', name: '即食阿胶糕礼盒 500g', reason: '主图 URL 超时，图片下载失败', time: hoursAgo(day * 24 + 2) });
   }
   syncStats.push({
     date: dateKey(day),
@@ -1159,7 +1203,7 @@ const configLogs = [
     module: '支付路由',
     operator: '平台超管',
     time: daysAgo(2),
-    summary: '关闭【鲜果时光】中兵收银链路，切换为自有微信支付',
+    summary: '关闭【本草堂】中兵收银链路，切换为自有微信支付',
     before: { zbPayEnabled: true, merchantPaySwitch: { m1: true, m2: true, m3: true } },
     after: { zbPayEnabled: true, merchantPaySwitch: { m1: true, m2: false, m3: true } }
   },
@@ -1216,7 +1260,7 @@ const logs = [
     module: '商品审核',
     action: '批量审核通过',
     target: '本地商品 2 条',
-    detail: '审核通过：有机压榨菜籽油 5L、海南贵妃芒 5 斤',
+    detail: '审核通过：岷县当归片 200g、维生素 C 咀嚼片 100 片',
     ip: '10.20.31.8',
     time: daysAgo(4)
   },
@@ -1225,7 +1269,7 @@ const logs = [
     operator: '平台超管',
     module: '系统配置',
     action: '更新支付路由',
-    target: '鲜果时光果蔬专营店',
+    target: '本草堂营养保健专营店',
     detail: '关闭中兵收银链路，切换为自有微信支付',
     ip: '10.20.31.8',
     time: daysAgo(2)
@@ -1235,7 +1279,7 @@ const logs = [
     operator: '张伟（供应商运营）',
     module: '商品中心',
     action: '提交商品审核',
-    target: '赣南脐橙 5 斤装',
+    target: '霍山石斛枫斗 100g',
     detail: '新增本地商品并提交平台审核',
     ip: '10.20.44.12',
     time: hoursAgo(30)

@@ -112,7 +112,7 @@ router.get('/home', (req, res) => {
   const merchant = findMerchant(d, req.query.appId);
   if (!merchant) return res.status(404).json({ message: '未识别到所属供应商' });
   const home = d.homeConfig[merchant.id];
-  const hotProducts = d.products
+  const recommendProducts = d.products
     .filter(
       (p) => p.merchantId === merchant.id && p.status === 'approved' && p.channelStatus === 'on'
     )
@@ -123,7 +123,8 @@ router.get('/home', (req, res) => {
     merchant,
     homeConfig: home,
     categories: d.categories,
-    hotProducts,
+    recommendProducts,
+    announcements: home?.announcements || [],
     promotion: d.config.promotions[merchant.id] || null,
     freightRule: merchant.freight,
     payChannels: {

@@ -120,6 +120,21 @@ a {
   margin-bottom: 12px;
 }
 
+.shop-block {
+  margin-bottom: 20px;
+}
+
+.shop-block .shop-section-title {
+  margin: 0 2px 10px;
+}
+
+.shop-empty {
+  text-align: center;
+  color: #a8afbd;
+  font-size: 12px;
+  padding: 28px 14px;
+}
+
 .shop-section-title {
   display: flex;
   align-items: center;
@@ -392,6 +407,101 @@ a {
   font-size: 12px;
   color: #5c6470;
   line-height: 1.6;
+}
+
+.shop-intro-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin: 0 0 12px;
+  padding: 10px 0;
+  border-top: 1px solid #eef3fb;
+  border-bottom: 1px solid #eef3fb;
+}
+
+.shop-intro-stat {
+  text-align: center;
+}
+
+.shop-intro-stat b {
+  display: block;
+  font-size: 16px;
+  color: var(--shop-primary);
+}
+
+.shop-intro-stat span {
+  font-size: 11px;
+  color: #8a919f;
+}
+
+.shop-announce {
+  padding: 4px 14px;
+}
+
+.shop-announce-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px 0;
+  border-bottom: 1px solid #f0f3f8;
+  cursor: pointer;
+}
+
+.shop-announce-item.last {
+  border-bottom: none;
+}
+
+.shop-announce-tag {
+  flex-shrink: 0;
+  font-size: 10px;
+  line-height: 18px;
+  padding: 0 7px;
+  border-radius: 6px;
+  color: var(--shop-primary);
+  background: color-mix(in srgb, var(--shop-primary) 12%, #fff);
+}
+
+.shop-announce-tag.tag-活动 {
+  color: #d4380d;
+  background: #fff2e8;
+}
+
+.shop-announce-tag.tag-公告 {
+  color: #0958d9;
+  background: #e6f0ff;
+}
+
+.shop-announce-tag.tag-健康 {
+  color: #237804;
+  background: #f0f9eb;
+}
+
+.shop-announce-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.shop-announce-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: #1f2329;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.shop-announce-desc {
+  margin-top: 3px;
+  font-size: 11px;
+  color: #8a919f;
+  line-height: 1.5;
+}
+
+.shop-announce-date {
+  flex-shrink: 0;
+  font-size: 11px;
+  color: #b0b6c2;
+  padding-top: 2px;
 }
 
 .shop-tag-row {
@@ -820,7 +930,7 @@ a {
 }
 
 .shop-entry-hero {
-  padding: 42px 24px 64px;
+  padding: 42px 24px 56px;
   color: #fff;
   background: linear-gradient(150deg, #1677ff, #0b1f3a 170%);
   border-radius: 0 0 28px 28px;
@@ -839,14 +949,18 @@ a {
 }
 
 .shop-store-list {
-  margin: -40px 14px 0;
+  margin: 16px 14px 0;
+}
+
+.shop-store-list .shop-section-title {
+  margin: 0 2px 18px;
 }
 
 .shop-store-card {
   background: #fff;
   border-radius: 16px;
   overflow: hidden;
-  margin-bottom: 12px;
+  margin-bottom: 16px;
   box-shadow: 0 6px 20px rgba(16, 36, 72, 0.08);
 }
 

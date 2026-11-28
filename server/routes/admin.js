@@ -72,12 +72,16 @@ router.post('/merchants', requireSuper, (req, res) => {
   d.merchants.push(merchant);
   d.homeConfig[id] = {
     themeColor: '#1677ff',
-    slogan: '品质好物 · 优选直供',
-    notice: '欢迎光临，全场满 99 元包邮',
+    slogan: '健康好物 · 优选直供',
     banners: [],
-    quickNav: [],
-    sections: [],
-    intro: { title: shortName || name, desc: '专注品质好物供应，为您提供优质服务。', tags: ['品质保障'], image: '' }
+    announcements: [],
+    intro: {
+      title: shortName || name,
+      desc: '专注健康好物供应，为您提供优质服务。',
+      tags: ['品质保障'],
+      stats: [],
+      image: ''
+    }
   };
   d.config.merchantPaySwitch[id] = true;
   d.config.freight[id] = merchant.freight;
