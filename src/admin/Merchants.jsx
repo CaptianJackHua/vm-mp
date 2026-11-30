@@ -209,7 +209,7 @@ function MerchantTab() {
         <Form form={form} layout="vertical" style={{ marginTop: 12 }}>
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0 16px' }}>
             <Form.Item name="name" label="商户名称" rules={[{ required: true }]}>
-              <Input placeholder="如：中兵优选供应链" />
+              <Input placeholder="如：中兵严选供应链" />
             </Form.Item>
             <Form.Item name="shortName" label="店铺简称">
               <Input placeholder="用于首页展示" />

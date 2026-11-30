@@ -4,7 +4,7 @@ import { seedData } from '../../server/seed.js';
 import { money, dateKey, nowISO, uid } from '../../shared/utils.js';
 
 const STORE_KEY = 'vm-mp-mock-db';
-const SEED_VERSION = 2;
+const SEED_VERSION = 3;
 
 let state = null;
 

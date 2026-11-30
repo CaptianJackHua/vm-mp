@@ -553,7 +553,7 @@ const homeConfig = {
       }
     ],
     intro: {
-      title: '中兵优选中医药',
+      title: '中兵严选中医药',
       desc:
         '深耕中医药供应链 12 年，与全国 20+ GAP 药材种植基地直连，中药饮片、参茸滋补品全程可溯源，为企业与家庭提供一站式健康方案。',
       tags: ['GAP 药材基地', '道地药材', '全程溯源', '无硫熏制'],
@@ -662,10 +662,10 @@ const homeConfig = {
 const merchants = [
   {
     id: 'm1',
-    name: '中兵优选中医药供应链',
+    name: '中兵严选中医药供应链',
     shortName: '中兵中医药',
     appId: 'wx0001supplier',
-    subject: '中兵优选中医药供应链管理有限公司',
+    subject: '中兵严选中医药供应链管理有限公司',
     contact: '张伟',
     phone: '13800001111',
     status: 'active',
@@ -1309,7 +1309,7 @@ const logs = [
     operator: '平台超管',
     module: '对账与报表',
     action: '差异工单指派',
-    target: `${dateKey(0)} 中兵收银 · 中兵优选`,
+    target: `${dateKey(0)} 中兵收银 · 中兵严选`,
     detail: '差异金额 12.8 元，指派给陈敏处理',
     ip: '10.20.31.8',
     time: hoursAgo(8)
